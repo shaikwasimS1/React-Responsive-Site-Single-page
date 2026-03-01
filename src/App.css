@@ -1,0 +1,133 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+
+/* Utilitites */
+body{
+    font-family: "Poppins", sans-serif;
+}
+
+.container{
+    width: 1200px;
+    margin: 0px auto;
+}
+a{
+ text-decoration: none;   
+}
+button{
+    padding: 8px 15px;
+    border: none;
+    border: 1px solid black;
+    border-radius:5px;
+}
+.button-red{
+    padding: 8px 15px;
+    border: none;
+    border-radius:5px;
+    background-color: #D01C28;
+    color: #fff;
+}
+
+/* Nav-bar-Section */
+
+.container-wrapper{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+    /* padding: 20px; */
+    margin-bottom: 50px;
+}
+
+.lists{
+    display: flex;
+    gap: 24px;
+    list-style: none;
+}
+.lists>li>a{
+    color: #2E2E2E;
+}
+
+/* .nav-btn>button{
+    padding: 8px 15px;
+    border: none;
+    border-radius:5px;
+    background-color: #D01C28;
+    color: #fff;
+} */
+
+/* Hero-Section */
+
+
+.hero{
+    height: 100px;
+}
+.hero-wrapper{
+    display: flex;
+}
+
+.hero-wrapper>div:last-child>img{
+    height: 487px;
+}
+.hero-wrapper h1{
+    font-size: 108px;
+    line-height: 90px;
+}
+
+.hero-wrapper p{
+    font-size: 16px;
+    font-weight: 600;
+    padding: 15px 0px;
+}
+
+.brand-logo{
+    padding: 10px 0px;
+    
+}
+
+
+.hero-wrapper >div>div>button:first-child{
+    margin-right: 40px;
+}
+
+.brand-logo>div:first-child{
+    margin-bottom:10px;
+    font-size: 12px;
+    color: #5A5959;
+}
+
+.brand-logo>div:last-child>img:first-child{
+    padding-right: 10px;
+}
+
+
+
+
+/* Media queary */
+
+@media only screen and (min-width:200px){
+    .display-block{
+        display:block
+    }
+
+}
+
+@media only screen and (max-width:768px){
+    .hero-wrapper{
+        display:inline-block;
+        padding: 40px 0px;
+    }
+     h1 ,p,.hero-wrapper>div>div,.hero-image-wrapper{
+        text-align: center;
+         padding: 40px 0px;
+       
+    }
+    .container-wrapper{
+        padding:0px 100px;
+    }
+    
+}
